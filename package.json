@@ -1,0 +1,29 @@
+{
+  "name": "mopidy-mcp",
+  "version": "0.0.1",
+  "description": "MCP server for Mopidy music server",
+  "main": "build/index.js",
+  "type": "module",
+  "scripts": {
+    "build": "tsc"
+  },
+  "keywords": [
+    "mopidy",
+    "mcp",
+    "music",
+    "server"
+  ],
+  "author": "pkielak",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.25.2",
+    "axios": "^1.6.2",
+    "zod": "^4.3.5"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/ws": "^8.5.5",
+    "ts-node": "^10.9.0",
+    "typescript": "^5.0.0"
+  }
+}
